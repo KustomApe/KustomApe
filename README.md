@@ -1,7 +1,10 @@
-- 👋 AsK from @KustomApe. ---
-  - I work as a CEO / engineer at KustomApe, inc.
-  - I use coding and designing skills to build an idea that comes from inside of me.
-  - Program is a tool, and expression to bring paper based idea to real world.
+- 👋 ask35 from @KustomApe. ---
+| name | role | skills | memo |
+| ask35 | CEO / fixer | engineering | --- |
+
+- I work as a CEO / engineer at KustomApe, inc.
+- I use coding and designing skills to build an idea that comes from inside of me.
+- Program is a tool, and expression to bring paper based idea to real world.
 
 - 👀 Love doing ---
   - Static web page.
