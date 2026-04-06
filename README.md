@@ -1,6 +1,8 @@
 - 👋 ask35 from @KustomApe. ---
-| name | role | skills | memo |
-| ask35 | CEO / fixer | engineering | --- |
+
+| name  | role             | skills | memo |
+| ----- | ---------------- | ------ | ---- |
+| ask35 | engineer / fixer | Python | ---  |
 
 - I work as a CEO / engineer at KustomApe, inc.
 - I use coding and designing skills to build an idea that comes from inside of me.
