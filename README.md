@@ -1,7 +1,10 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-sm.svg">
+  <!-- テーマを固定した人の画面では、GitHub が prefers-color-scheme を含む条件を書き換えて幅の条件を消す。
+       先に来たものが選ばれるので、PC 用を上に置く -->
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-sm.svg">
   <source media="(max-width: 600px)" srcset="./assets/hero-light-sm.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <img src="./assets/hero-light.svg" width="100%" alt="ask35 — ReDesign the Made in Japan. A tachometer drawn in brush strokes of sumi ink.">
 </picture>
 
